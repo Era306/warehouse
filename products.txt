@@ -1,0 +1,2 @@
+Phone,all,12,1000.0,18.03.26,techno
+karamat,all,1,8.0,31.08.10,Qara
